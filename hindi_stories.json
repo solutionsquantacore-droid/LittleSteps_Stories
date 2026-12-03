@@ -1,10 +1,23 @@
 {
-  "last_updated": "2026-12-02T18:48:19.325719+00:00",
-  "total_videos": 752,
+  "last_updated": "2026-12-03T22:31:34.226333+00:00",
+  "total_videos": 753,
   "channels": [
     "@infobellshindirhymes"
   ],
   "videos": [
+    {
+      "id": "_2OAw_i6EUc",
+      "title": "Munna Ki Merry Go Round Sawari 🐴🎠- Chal Chal Horse Song | Hindi Rhymes for Children | Infobells",
+      "video_url": "https://www.youtube.com/watch?v=_2OAw_i6EUc",
+      "embed_url": "https://www.youtube.com/embed/_2OAw_i6EUc",
+      "thumbnail_url": "https://i.ytimg.com/vi/_2OAw_i6EUc/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDxzjm3jQgY9b4WPb0Hefnh4tUwaw",
+      "thumbnail_hq": "https://i.ytimg.com/vi/_2OAw_i6EUc/hqdefault.jpg",
+      "duration": "2:05",
+      "duration_seconds": 125,
+      "views": 7000,
+      "channel_name": "Infobells - Hindi",
+      "channel_handle": "@infobellshindirhymes"
+    },
     {
       "id": "1UXXUyOhgXc",
       "title": "Aloo Kachaloo Kahan Gaye The? Park Mein Jhoola Jhool Rahe The | Hindi Rhymes for Kids | Infobells",
@@ -14,7 +27,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/1UXXUyOhgXc/hqdefault.jpg",
       "duration": "3:52",
       "duration_seconds": 232,
-      "views": 50000,
+      "views": 57000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -27,7 +40,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/dvcekj8eiLE/hqdefault.jpg",
       "duration": "4:54",
       "duration_seconds": 294,
-      "views": 51000,
+      "views": 53000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -40,7 +53,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/1jNIrG4fIhE/hqdefault.jpg",
       "duration": "2:32",
       "duration_seconds": 152,
-      "views": 52000,
+      "views": 66000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -53,7 +66,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/BnV91H96Peg/hqdefault.jpg",
       "duration": "14:55",
       "duration_seconds": 895,
-      "views": 890000,
+      "views": 905000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -105,7 +118,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/l8uAx1jKrVY/hqdefault.jpg",
       "duration": "13:49",
       "duration_seconds": 829,
-      "views": 5100000,
+      "views": 5200000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -131,7 +144,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/5JpB1F83V7k/hqdefault.jpg",
       "duration": "15:48",
       "duration_seconds": 948,
-      "views": 4200000,
+      "views": 4300000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -144,7 +157,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/RjJZ0oMAXkY/hqdefault.jpg",
       "duration": "10:31",
       "duration_seconds": 631,
-      "views": 73000,
+      "views": 74000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -196,7 +209,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/MHjaCfDh_Mk/hqdefault.jpg",
       "duration": "2:33",
       "duration_seconds": 153,
-      "views": 93000,
+      "views": 94000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -209,7 +222,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/fdtmrtd7AfU/hqdefault.jpg",
       "duration": "12:23",
       "duration_seconds": 743,
-      "views": 275000,
+      "views": 276000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -274,7 +287,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/6L00g81NMuE/hqdefault.jpg",
       "duration": "10:55",
       "duration_seconds": 655,
-      "views": 790000,
+      "views": 796000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -326,7 +339,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/QWMs0pevXRc/hqdefault.jpg",
       "duration": "4:09",
       "duration_seconds": 249,
-      "views": 5600000,
+      "views": 5700000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -339,7 +352,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/nof7o-JnA18/hqdefault.jpg",
       "duration": "17:37",
       "duration_seconds": 1057,
-      "views": 962000,
+      "views": 969000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -365,7 +378,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/G3rHTVuLXe4/hqdefault.jpg",
       "duration": "3:21",
       "duration_seconds": 201,
-      "views": 546000,
+      "views": 547000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -378,7 +391,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/CvaTWR7mVmY/hqdefault.jpg",
       "duration": "17:04",
       "duration_seconds": 1024,
-      "views": 616000,
+      "views": 617000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -391,7 +404,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/0VRwPWKQOXY/hqdefault.jpg",
       "duration": "11:07",
       "duration_seconds": 667,
-      "views": 662000,
+      "views": 663000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -417,7 +430,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/71Xe1JqnGAE/hqdefault.jpg",
       "duration": "3:02",
       "duration_seconds": 182,
-      "views": 842000,
+      "views": 850000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -469,7 +482,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/Kvd5WGzKZOw/hqdefault.jpg",
       "duration": "9:30",
       "duration_seconds": 570,
-      "views": 888000,
+      "views": 889000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -716,7 +729,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/WVNHRQ8v6LY/hqdefault.jpg",
       "duration": "3:34",
       "duration_seconds": 214,
-      "views": 346000,
+      "views": 347000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -729,7 +742,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/waE71uxhzfE/hqdefault.jpg",
       "duration": "3:40",
       "duration_seconds": 220,
-      "views": 769000,
+      "views": 770000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -846,7 +859,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/h9UUEg0yMzQ/hqdefault.jpg",
       "duration": "2:04",
       "duration_seconds": 124,
-      "views": 238000,
+      "views": 239000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -898,7 +911,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/IYc7h9fzt-s/hqdefault.jpg",
       "duration": "18:33",
       "duration_seconds": 1113,
-      "views": 745000,
+      "views": 746000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -911,7 +924,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/DxB9XcA5USY/hqdefault.jpg",
       "duration": "12:37",
       "duration_seconds": 757,
-      "views": 892000,
+      "views": 893000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -950,7 +963,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/HS0UFtwp3Xs/hqdefault.jpg",
       "duration": "2:45",
       "duration_seconds": 165,
-      "views": 364000,
+      "views": 365000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -1002,7 +1015,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/7UqljRBcHuw/hqdefault.jpg",
       "duration": "3:24",
       "duration_seconds": 204,
-      "views": 201000000,
+      "views": 202000000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -1093,7 +1106,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/e7Lvj14-U8k/hqdefault.jpg",
       "duration": "3:44",
       "duration_seconds": 224,
-      "views": 938000,
+      "views": 939000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -1275,7 +1288,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/bkLUGS_Q3K0/hqdefault.jpg",
       "duration": "14:23",
       "duration_seconds": 863,
-      "views": 697000,
+      "views": 698000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -1314,7 +1327,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/fKEQqH41VCY/hqdefault.jpg",
       "duration": "2:18",
       "duration_seconds": 138,
-      "views": 971000,
+      "views": 972000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -1938,7 +1951,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/J3UPG9lFYYQ/hqdefault.jpg",
       "duration": "2:05",
       "duration_seconds": 125,
-      "views": 762000,
+      "views": 763000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -2549,7 +2562,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/8Gr5X4v00e4/hqdefault.jpg",
       "duration": "2:43",
       "duration_seconds": 163,
-      "views": 674000,
+      "views": 675000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -3004,7 +3017,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/CUDEVgDeCfI/hqdefault.jpg",
       "duration": "9:49",
       "duration_seconds": 589,
-      "views": 622000000,
+      "views": 623000000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -3160,7 +3173,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/c54T_bj7EPc/hqdefault.jpg",
       "duration": "2:11",
       "duration_seconds": 131,
-      "views": 973000,
+      "views": 974000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -3225,7 +3238,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/3-g_vaXZbls/hqdefault.jpg",
       "duration": "1:50",
       "duration_seconds": 110,
-      "views": 571000,
+      "views": 572000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -8490,7 +8503,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/bqPUUa9wRxA/hqdefault.jpg",
       "duration": "59",
       "duration_seconds": 59,
-      "views": 545000,
+      "views": 546000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -9179,7 +9192,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/x_NiA_-E51E/hqdefault.jpg",
       "duration": "1:03",
       "duration_seconds": 63,
-      "views": 279000000,
+      "views": 280000000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -9452,7 +9465,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/cL3GfoTyloc/hqdefault.jpg",
       "duration": "1:21",
       "duration_seconds": 81,
-      "views": 417000000,
+      "views": 418000000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
@@ -9738,7 +9751,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/FKFDGvOdJ9g/hqdefault.jpg",
       "duration": "1:06",
       "duration_seconds": 66,
-      "views": 607000000,
+      "views": 608000000,
       "channel_name": "Infobells - Hindi",
       "channel_handle": "@infobellshindirhymes"
     },
