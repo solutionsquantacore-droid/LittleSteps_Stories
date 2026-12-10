@@ -1,11 +1,24 @@
 {
-  "last_updated": "2026-12-09T08:12:33.405027+00:00",
-  "total_videos": 718,
+  "last_updated": "2026-12-10T11:46:18.776187+00:00",
+  "total_videos": 719,
   "channels": [
     "@FairyTales.English",
     "@MrBookandMeStories"
   ],
   "videos": [
+    {
+      "id": "l5KZcQwu_TU",
+      "title": "Panda and the Iceman & Jungle Cup 🐼🍦| Fairy Tales and Stories for Kids",
+      "video_url": "https://www.youtube.com/watch?v=l5KZcQwu_TU",
+      "embed_url": "https://www.youtube.com/embed/l5KZcQwu_TU",
+      "thumbnail_url": "https://i.ytimg.com/vi/l5KZcQwu_TU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBPNF8An2izg-XoYlP9tXbpxOr30Q",
+      "thumbnail_hq": "https://i.ytimg.com/vi/l5KZcQwu_TU/hqdefault.jpg",
+      "duration": "16:49",
+      "duration_seconds": 1009,
+      "views": 1300,
+      "channel_name": "Fairy Tales and Stories for Kids",
+      "channel_handle": "@FairyTales.English"
+    },
     {
       "id": "mN6SudMmVz8",
       "title": "The Nutcracker & The Christmas Gift Factory 🎁🎄 | Fairy Tales and Stories for Kids",
@@ -15,7 +28,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/mN6SudMmVz8/hqdefault.jpg",
       "duration": "18:33",
       "duration_seconds": 1113,
-      "views": 10000,
+      "views": 14000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -28,7 +41,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/1bzozyL1UCk/hqdefault.jpg",
       "duration": "19:13",
       "duration_seconds": 1153,
-      "views": 2800,
+      "views": 3000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -41,7 +54,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/54paxeyZt78/hqdefault.jpg",
       "duration": "22:59",
       "duration_seconds": 1379,
-      "views": 7200,
+      "views": 8100,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -54,7 +67,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/DBNEgOl8-MM/hqdefault.jpg",
       "duration": "18:53",
       "duration_seconds": 1133,
-      "views": 31000,
+      "views": 34000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -67,7 +80,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/JSw2qlZ4lx0/hqdefault.jpg",
       "duration": "16:09",
       "duration_seconds": 969,
-      "views": 12000,
+      "views": 13000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -80,7 +93,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/pRAalfvUECI/hqdefault.jpg",
       "duration": "17:22",
       "duration_seconds": 1042,
-      "views": 11000,
+      "views": 12000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -119,7 +132,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/V9EvzHkJ5QE/hqdefault.jpg",
       "duration": "13:16",
       "duration_seconds": 796,
-      "views": 86000,
+      "views": 87000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -184,7 +197,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/Xq7fE9udy_s/hqdefault.jpg",
       "duration": "19:07",
       "duration_seconds": 1147,
-      "views": 336000,
+      "views": 347000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -210,7 +223,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/yQ_J_MO1stc/hqdefault.jpg",
       "duration": "21:52",
       "duration_seconds": 1312,
-      "views": 500000,
+      "views": 505000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -223,7 +236,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/O8GWyFZtvUQ/hqdefault.jpg",
       "duration": "13:36",
       "duration_seconds": 816,
-      "views": 567000,
+      "views": 569000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -262,7 +275,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/A15ArQXj8nQ/hqdefault.jpg",
       "duration": "26:58",
       "duration_seconds": 1618,
-      "views": 159000,
+      "views": 161000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -275,7 +288,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/Y41XssZ6oLc/hqdefault.jpg",
       "duration": "18:36",
       "duration_seconds": 1116,
-      "views": 197000,
+      "views": 199000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -288,7 +301,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/s5NX6I6yHDA/hqdefault.jpg",
       "duration": "22:24",
       "duration_seconds": 1344,
-      "views": 70000,
+      "views": 71000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -340,7 +353,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/sP6qVLny0NI/hqdefault.jpg",
       "duration": "16:20",
       "duration_seconds": 980,
-      "views": 35000,
+      "views": 36000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -405,7 +418,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/SyaT4BdGBa4/hqdefault.jpg",
       "duration": "16:34",
       "duration_seconds": 994,
-      "views": 36000,
+      "views": 37000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -548,7 +561,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/quUN986N3sI/hqdefault.jpg",
       "duration": "18:58",
       "duration_seconds": 1138,
-      "views": 310000,
+      "views": 311000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -600,7 +613,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/RVOOfFtvuDM/hqdefault.jpg",
       "duration": "31:39",
       "duration_seconds": 1899,
-      "views": 78000,
+      "views": 79000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -834,7 +847,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/wM98O4oxHA8/hqdefault.jpg",
       "duration": "13:19",
       "duration_seconds": 799,
-      "views": 371000,
+      "views": 374000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -873,7 +886,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/yFGug5-yvBU/hqdefault.jpg",
       "duration": "48:11",
       "duration_seconds": 2891,
-      "views": 214000,
+      "views": 215000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -886,7 +899,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/OW658aSZo-k/hqdefault.jpg",
       "duration": "16:42",
       "duration_seconds": 1002,
-      "views": 883000,
+      "views": 884000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -1003,7 +1016,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/r-5cfE5ZoNc/hqdefault.jpg",
       "duration": "15:34",
       "duration_seconds": 934,
-      "views": 159000,
+      "views": 161000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -1068,7 +1081,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/ZGtS8nooq8M/hqdefault.jpg",
       "duration": "11:53",
       "duration_seconds": 713,
-      "views": 188000,
+      "views": 190000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -1172,7 +1185,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/eaPE_Dwti60/hqdefault.jpg",
       "duration": "2:03:56",
       "duration_seconds": 7436,
-      "views": 378000,
+      "views": 379000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -1302,7 +1315,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/9upj9Ui4mL0/hqdefault.jpg",
       "duration": "29:56",
       "duration_seconds": 1796,
-      "views": 387000,
+      "views": 388000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -1705,7 +1718,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/nj7qR_tHbLc/hqdefault.jpg",
       "duration": "27:49",
       "duration_seconds": 1669,
-      "views": 647000,
+      "views": 648000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -1939,7 +1952,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/xTejT6MrfQA/hqdefault.jpg",
       "duration": "31:14",
       "duration_seconds": 1874,
-      "views": 73000,
+      "views": 74000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -1991,7 +2004,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/k-9dy311OAE/hqdefault.jpg",
       "duration": "42:14",
       "duration_seconds": 2534,
-      "views": 759000,
+      "views": 760000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -2108,7 +2121,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/cmp7tNbnKlA/hqdefault.jpg",
       "duration": "38:51",
       "duration_seconds": 2331,
-      "views": 733000,
+      "views": 734000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -2160,7 +2173,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/Q1phPDqrwSo/hqdefault.jpg",
       "duration": "35:54",
       "duration_seconds": 2154,
-      "views": 151000,
+      "views": 152000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -2238,7 +2251,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/Qa3pJyX7ETk/hqdefault.jpg",
       "duration": "43:48",
       "duration_seconds": 2628,
-      "views": 55000,
+      "views": 56000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -2303,7 +2316,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/L9pRpBB8E74/hqdefault.jpg",
       "duration": "26:53",
       "duration_seconds": 1613,
-      "views": 169000,
+      "views": 170000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -2420,7 +2433,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/alGuHIFLPjw/hqdefault.jpg",
       "duration": "2:00:49",
       "duration_seconds": 7249,
-      "views": 578000,
+      "views": 579000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -2524,7 +2537,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/-SDH78HEBHE/hqdefault.jpg",
       "duration": "7:46",
       "duration_seconds": 466,
-      "views": 699000,
+      "views": 700000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -2576,7 +2589,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/rDauX63i_zs/hqdefault.jpg",
       "duration": "4:16",
       "duration_seconds": 256,
-      "views": 91000,
+      "views": 92000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -2615,7 +2628,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/VXFlRL9614s/hqdefault.jpg",
       "duration": "49:44",
       "duration_seconds": 2984,
-      "views": 924000,
+      "views": 925000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -2667,7 +2680,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/yi1tPib8c60/hqdefault.jpg",
       "duration": "41:06",
       "duration_seconds": 2466,
-      "views": 687000,
+      "views": 688000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -2719,7 +2732,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/vFnUMZe58Ic/hqdefault.jpg",
       "duration": "22:38",
       "duration_seconds": 1358,
-      "views": 506000,
+      "views": 507000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -2771,7 +2784,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/aywTXRxygS4/hqdefault.jpg",
       "duration": "18:50",
       "duration_seconds": 1130,
-      "views": 142000,
+      "views": 143000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -2810,7 +2823,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/1dKbCiLKkjI/hqdefault.jpg",
       "duration": "1:05:05",
       "duration_seconds": 3905,
-      "views": 814000,
+      "views": 815000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -2823,7 +2836,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/c5cRsKMjlPM/hqdefault.jpg",
       "duration": "17:23",
       "duration_seconds": 1043,
-      "views": 179000,
+      "views": 180000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -2888,7 +2901,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/qBvqCSgKKlo/hqdefault.jpg",
       "duration": "1:20:22",
       "duration_seconds": 4822,
-      "views": 926000,
+      "views": 927000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -2901,7 +2914,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/oHJKoc5MNf4/hqdefault.jpg",
       "duration": "25:03",
       "duration_seconds": 1503,
-      "views": 491000,
+      "views": 492000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -3577,7 +3590,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/CoXY4y3_bJk/hqdefault.jpg",
       "duration": "9:10",
       "duration_seconds": 550,
-      "views": 377000,
+      "views": 378000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -3707,7 +3720,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/-o3qQRfFW1I/hqdefault.jpg",
       "duration": "26:42",
       "duration_seconds": 1602,
-      "views": 599000,
+      "views": 600000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -3733,7 +3746,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/MHO732PY4pc/hqdefault.jpg",
       "duration": "8:33",
       "duration_seconds": 513,
-      "views": 178000,
+      "views": 179000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -4058,7 +4071,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/ZXWV3lafnRQ/hqdefault.jpg",
       "duration": "8:54",
       "duration_seconds": 534,
-      "views": 957000,
+      "views": 958000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -4188,7 +4201,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/YGFn37crMtU/hqdefault.jpg",
       "duration": "8:03",
       "duration_seconds": 483,
-      "views": 607000,
+      "views": 608000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -4396,7 +4409,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/yIli3qcn0Lo/hqdefault.jpg",
       "duration": "8:27",
       "duration_seconds": 507,
-      "views": 955000,
+      "views": 956000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -5306,7 +5319,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/ph3T4EX6-IM/hqdefault.jpg",
       "duration": "25:14",
       "duration_seconds": 1514,
-      "views": 452000,
+      "views": 453000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -5670,7 +5683,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/li2lRDs6Ci8/hqdefault.jpg",
       "duration": "9:20",
       "duration_seconds": 560,
-      "views": 715000,
+      "views": 716000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -5917,7 +5930,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/tR1DEqDzIJo/hqdefault.jpg",
       "duration": "12:34",
       "duration_seconds": 754,
-      "views": 329000,
+      "views": 330000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -6697,7 +6710,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/PhH5ICF-KQQ/hqdefault.jpg",
       "duration": "59:14",
       "duration_seconds": 3554,
-      "views": 803000,
+      "views": 804000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -6879,7 +6892,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/Ey6CE7qQidA/hqdefault.jpg",
       "duration": "27:50",
       "duration_seconds": 1670,
-      "views": 105000,
+      "views": 106000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -7646,7 +7659,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/X0-9b0S42HI/hqdefault.jpg",
       "duration": "8:08",
       "duration_seconds": 488,
-      "views": 969000,
+      "views": 970000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -7763,7 +7776,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/KEIhYN_70EI/hqdefault.jpg",
       "duration": "11:12",
       "duration_seconds": 672,
-      "views": 944000,
+      "views": 945000,
       "channel_name": "Fairy Tales and Stories for Kids",
       "channel_handle": "@FairyTales.English"
     },
@@ -8413,7 +8426,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/eP9Dft7YbXQ/hqdefault.jpg",
       "duration": "9:17",
       "duration_seconds": 557,
-      "views": 170000,
+      "views": 171000,
       "channel_name": "Mr Book and Me Stories",
       "channel_handle": "@MrBookandMeStories"
     },
@@ -8426,7 +8439,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/574ostPpoKw/hqdefault.jpg",
       "duration": "8:53",
       "duration_seconds": 533,
-      "views": 146000,
+      "views": 147000,
       "channel_name": "Mr Book and Me Stories",
       "channel_handle": "@MrBookandMeStories"
     },
@@ -8439,7 +8452,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/05cNmC2c12U/hqdefault.jpg",
       "duration": "9:21",
       "duration_seconds": 561,
-      "views": 242000,
+      "views": 243000,
       "channel_name": "Mr Book and Me Stories",
       "channel_handle": "@MrBookandMeStories"
     },
@@ -8452,7 +8465,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/az5wNV-q45w/hqdefault.jpg",
       "duration": "8:34",
       "duration_seconds": 514,
-      "views": 178000,
+      "views": 179000,
       "channel_name": "Mr Book and Me Stories",
       "channel_handle": "@MrBookandMeStories"
     },
@@ -8465,7 +8478,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/-M3Y3e9a1R4/hqdefault.jpg",
       "duration": "10:33",
       "duration_seconds": 633,
-      "views": 575000,
+      "views": 577000,
       "channel_name": "Mr Book and Me Stories",
       "channel_handle": "@MrBookandMeStories"
     },
@@ -8543,7 +8556,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/zo_ZYM1QqaU/hqdefault.jpg",
       "duration": "8:25",
       "duration_seconds": 505,
-      "views": 216000,
+      "views": 217000,
       "channel_name": "Mr Book and Me Stories",
       "channel_handle": "@MrBookandMeStories"
     },
@@ -8595,7 +8608,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/B_2Qplm0km0/hqdefault.jpg",
       "duration": "8:35",
       "duration_seconds": 515,
-      "views": 49000,
+      "views": 50000,
       "channel_name": "Mr Book and Me Stories",
       "channel_handle": "@MrBookandMeStories"
     },
@@ -8608,7 +8621,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/xott1I59gM0/hqdefault.jpg",
       "duration": "9:52",
       "duration_seconds": 592,
-      "views": 317000,
+      "views": 318000,
       "channel_name": "Mr Book and Me Stories",
       "channel_handle": "@MrBookandMeStories"
     },
@@ -8660,7 +8673,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/PDBxR58Isy4/hqdefault.jpg",
       "duration": "4:44",
       "duration_seconds": 284,
-      "views": 59000,
+      "views": 60000,
       "channel_name": "Mr Book and Me Stories",
       "channel_handle": "@MrBookandMeStories"
     },
@@ -8699,7 +8712,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/xIpYuuhPQGU/hqdefault.jpg",
       "duration": "9:04",
       "duration_seconds": 544,
-      "views": 743000,
+      "views": 744000,
       "channel_name": "Mr Book and Me Stories",
       "channel_handle": "@MrBookandMeStories"
     },
@@ -8738,7 +8751,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/F3DOvMarK40/hqdefault.jpg",
       "duration": "8:59",
       "duration_seconds": 539,
-      "views": 694000,
+      "views": 697000,
       "channel_name": "Mr Book and Me Stories",
       "channel_handle": "@MrBookandMeStories"
     },
@@ -8751,7 +8764,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/XagZjJK70Tg/hqdefault.jpg",
       "duration": "9:42",
       "duration_seconds": 582,
-      "views": 39000,
+      "views": 40000,
       "channel_name": "Mr Book and Me Stories",
       "channel_handle": "@MrBookandMeStories"
     },
@@ -8855,7 +8868,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/j4bRXWQrM9A/hqdefault.jpg",
       "duration": "9:07",
       "duration_seconds": 547,
-      "views": 471000,
+      "views": 472000,
       "channel_name": "Mr Book and Me Stories",
       "channel_handle": "@MrBookandMeStories"
     },
@@ -8881,7 +8894,7 @@
       "thumbnail_hq": "https://i.ytimg.com/vi/v_NwMGuDF6w/hqdefault.jpg",
       "duration": "9:08",
       "duration_seconds": 548,
-      "views": 837000,
+      "views": 838000,
       "channel_name": "Mr Book and Me Stories",
       "channel_handle": "@MrBookandMeStories"
     },
