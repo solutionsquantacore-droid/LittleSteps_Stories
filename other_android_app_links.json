@@ -4,6 +4,6 @@
     "package": "com.quantacore.littleartists",
     "download_url": "https://play.google.com/store/apps/details?id=com.quantacore.littleartists",
     "thumbnail_url": "https://solutionsquantacore-droid.github.io/LittleSteps_Stories/thumbnails/little_artists.webp",
-    "enabled": true
+    "enabled": false
   }
 ]
